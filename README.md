@@ -3,7 +3,7 @@
 
 > 基于 YOLO11m 的道路交通场景目标检测 ｜ PyTorch ｜ ONNX ｜ 实时检测
 >
-> **作者**：巫伟鑫 ｜ **时间**：2024.05 - 2024.08
+> **作者**：lanyunayue ｜ **时间**：2024.05 - 2024.08
 >
 > ⚠️ **项目说明**：这是一个课程学习 / 个人练手项目，基于 [Ultralytics](https://github.com/ultralytics/ultralytics) 官方库进行二次开发和学习。目的是系统学习目标检测从原理到部署的完整流程，代码和模型尚有许多不足之处，欢迎交流指正！
 
@@ -252,7 +252,7 @@ python export.py --weights yolov11m.pt --format engine
 
 ## 关于作者
 
-巫伟鑫 | 深圳信息职业技术大学 | 智能网联汽车工程技术（鸿蒙班）
+lanyunayue
 
 📧 wwxwuweixin@qq.com | 🌐 github.com/lanyunayue
 
